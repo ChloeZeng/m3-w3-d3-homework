@@ -1,0 +1,34 @@
+/* Nest Nav */
+
+@import 'colors';
+
+@mixin center-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav {
+  background-color: $gold;
+  padding: 1rem;
+
+  ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding-left: 2rem;
+
+    li {
+      a {
+        color: $white;
+        text-decoration: none;
+        font-family: $font-main;
+
+        &:hover {
+          color: $green-light;
+        }
+      }
+    }
+  }
+}
